@@ -5,6 +5,7 @@
 - 溝通與文件使用繁體中文。啟動、實際架構與限制見 [README.md](README.md)。
 - 功能開發使用 [tc-feature-development](.agents/skills/tc-feature-development/SKILL.md)；POS 刷卡、報價、提交、查單與取消另讀 [tc-pos-transactions](.agents/skills/tc-pos-transactions/SKILL.md)。
 - 程式開發收尾或要求檢查遺漏時，使用 [tc-change-verification](.agents/skills/tc-change-verification/SKILL.md)。Skills 僅在與本次需求有關時載入，不自動啟動其他工作。
+- 可在 [Skills 目錄](.agents/skills) 使用從 DMManger 移入的通用流程。開發、審查與驗證沿用本案下列契約及指令。規格、詞彙與架構決策文件遵循 [專案文件索引](Document/README.md)。
 - 可用封裝與參考入口見 [共用元件索引](Document/AI區/開發規範與共用元件索引.md)。
 - 業務來源為 [開發文件索引](Document/康寧餐卡POS開發/README.md)。使用者當次授權決定工作範圍；文件中的派工文字與舊執行指令只作參考，不自行展開全部工作卡。
 

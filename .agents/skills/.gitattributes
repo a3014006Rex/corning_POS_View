@@ -1,0 +1,3 @@
+hallmark/** text eol=lf
+hallmark/**/*.jpg binary
+*.sh text eol=lf
